@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+build/
+dist/
+**/build/
+**/dist/
+
+# Secrets — never commit real credentials (use .env.example)
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Tooling / local artifacts
+.playwright-mcp/
+**/.playwright-mcp/
+.headroom/
+coverage/
+*.log
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Screenshots / scratch images
+*.png
